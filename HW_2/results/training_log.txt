@@ -1,0 +1,6 @@
+Training completed
+Final train loss: 7.5765
+Final val loss: 6.0669
+Classification: 2.1979
+BBox regression: 0.5312
+GIoU: 1.3612
